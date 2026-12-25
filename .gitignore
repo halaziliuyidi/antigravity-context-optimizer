@@ -1,0 +1,18 @@
+# OS Metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor & Temporary Files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/*.log
+
+# Logs & Local Secrets
+*.log
+language_server.log
+.env
+.env.*
+*.local.md
